@@ -4,5 +4,5 @@
 **Facebook:**  
 * [Lâm Quang Trí](https://www.facebook.com/vtayc)  
 
-**Điện thoại:**
+**Zalo/Điện thoại:**
 * 0939881273
