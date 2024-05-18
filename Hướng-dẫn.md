@@ -1,4 +1,4 @@
-# **Hướng dẫn cài đặt bằng docker**
+# **Hướng dẫn cài đặt bằng Docker**
 ## **B1: Clone project về**
 ![image](https://github.com/3V2T/library-api/assets/93394403/c100395a-cafa-4d8b-a763-ccc3531e7058)
 ## **B2: Chạy lệnh docker compose up**
