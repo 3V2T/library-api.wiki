@@ -1,7 +1,7 @@
 ### **Lưu ý: cần bật Docker trước khi chạy command**  
 # **B1: Clone project về**  
 ![image](https://github.com/3V2T/library-api/assets/93394403/c100395a-cafa-4d8b-a763-ccc3531e7058)  
-# **B2: Chạy lệnh docker compose up**  
+# **B2: Chạy lệnh docker compose up -d -V**  
 **Lưu ý: cần chạy command trong thư mục chứa project**
 ![image](https://github.com/3V2T/library-api/assets/93394403/30691a49-6d6b-4216-b05d-ff1b6b2bb682)  
 Hiển thị như hàng cuối thì mới chuyển sang bước tiếp theo. Nhớ là phải có bind address rồi.  
